@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Escola de Vôlei Evoluir</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #013A63;
+      --accent: #7FFF00;
+      --light: #f9f9f9;
+      --dark: #1a1a1a;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: var(--light);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--primary);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      font-weight: 800;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      list-style: none;
+      margin-top: 15px;
+    }
+
+    nav ul li {
+      margin: 10px;
+    }
+
+    nav ul li a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+      padding: 8px 16px;
+      border-radius: 4px;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      background-color: rgba(255, 255, 255, 0.15);
+    }
+
+    section {
+      padding: 70px 20px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2.2em;
+      color: var(--primary);
+      margin-bottom: 40px;
+    }
+
+    .img-topo, .card img {
+      width: 100%;
+      border-radius: 10px;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+
+    .img-topo {
+      max-height: 400px;
+    }
+
+    .card {
+      background-color: white;
+      border-left: 5px solid var(--accent);
+      padding: 25px;
+      border-radius: 8px;
+      margin-bottom: 25px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.02);
+    }
+
+    .card h3 {
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .form-container {
+      background-color: white;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    }
+
+    .form-container input,
+    .form-container textarea {
+      width: 100%;
+      padding: 14px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1em;
+    }
+
+    .form-container button {
+      background-color: var(--accent);
+      color: #000;
+      font-weight: 600;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .form-container button:hover {
+      background-color: #66ff00;
+    }
+
+    footer {
+      background-color: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+      font-size: 0.9em;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+      }
+
+      header h1 {
+        font-size: 2em;
+      }
+
+      h2 {
+        font-size: 1.8em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Escola de Vôlei Evoluir</h1>
+  <nav>
+    <ul>
+      <li><a href="#inicio">Início</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#treinos">Treinos</a></li>
+      <li><a href="#professores">Equipe</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="inicio">
+  <div class="container">
+    <img class="img-topo" src="QUADRA-VOLEI.webp" alt="Quadra de vôlei">
+    <h2>Transformando atletas, inspirando pessoas.</h2>
+    <p>Na Escola de Vôlei Evoluir, unimos paixão e disciplina para formar atletas completos. Nossos treinos são baseados em metodologia moderna, com foco técnico, tático e humano. Aqui você não só aprende a jogar vôlei – você evolui como pessoa, melhora sua saude ao praticar o esporte e so tras beneficios.</p>
+  </div>
+</section>
+
+<section id="sobre">
+  <div class="container">
+    <h2>Quem Somos</h2>
+    <img class="img-topo" src="VOLEI.jpg"Treinamento de grupo">
+    <p>Fundada em 2019, a Escola Evoluir é um espaço de desenvolvimento esportivo que atende crianças, adolescentes e adultos. Com treinadores capacitados e uma estrutura acolhedora, nossa missão é transformar vidas por meio do esporte e da educação física. <BR>LOCALIZADA EM VALPARAISO DE GOIAS NOSSA Escola tem como objetivo incentivar a pratica do esporte e trazer beneficios para nossa comunidade
+    , com treinos tanto para crianças como para adultos nossa escola so tem a espandir e trazer beneficios. </BR></p>
+  </div>
+</section>
+
+<section id="treinos">
+  <div class="container">
+    <h2>Modalidades e Treinos</h2>
+
+    <div class="card">
+      <img src="Crianças-jogam-voleibol-núcleos-pretendem-desenvolver-o-esporte-Foto-Mauro-Neto-Sejel.jpg" alt="Crianças jogando vôlei">
+      <h3>Vôlei Iniciação (7 a 10 anos)</h3>
+      <p>Brincadeiras e atividades motoras para desenvolver habilidades básicas com diversão.</p>
+    </div>
+
+    <div class="card">
+      <img src="adolescente volei.jpg" alt="Adolescentes treinando">
+      <h3>Vôlei Juvenil (11 a 17 anos)</h3>
+      <p>Treinamento técnico completo com foco em fundamentos, regras e jogos amistosos.</p>
+    </div>
+
+    <div class="card">
+      <img src="adultooo.jpeg" alt="Adultos praticando vôlei">
+      <h3>Turma Adulta</h3>
+      <p>Aulas voltadas para prática saudável do esporte, sem necessidade de experiência prévia.</p>
+    </div>
+
+    <div class="card">
+      <img src="volei campeonato.jpeg" alt="Equipe de alto rendimento">
+      <h3>Alto Rendimento</h3>
+      <p>Equipe de competição com foco em campeonatos regionais e estaduais.</p>
+    </div>
+  </div>
+</section>
+
+<section id="professores">
+  <div class="container">
+    <h2>Nossa Equipe Técnica</h2>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600880292217-7d4bb3021ef4?auto=format&fit=crop&w=800&q=80" alt="Treinador Gustavo Ferreira">
+      <h3>Gustavo Ferreira</h3>
+      <p>Coordenador técnico da nossa escola e dono da nossa empressa, estudante da escola do futuro de valparaiso de goias .</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1616587890670-b04649d2d66d?auto=format&fit=crop
